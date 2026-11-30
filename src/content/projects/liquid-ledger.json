@@ -1,0 +1,14 @@
+{
+  "name": "Liquid Ledger",
+  "order": 10,
+  "featured": false,
+  "accent": "indigo",
+  "inProgress": false,
+  "disciplines": "web",
+  "status": "Pilot Programme",
+  "url": "https://liquidledger.spiderintheweb.nl",
+  "summary": "A bookkeeping solution for drinks-based companies, from liquor to beer to soda to water. Bookkeeping made easy including stock management for a basic price.",
+  "image": "../../assets/projects/liquid-ledger/image.png",
+  "imageFocus": "top",
+  "tileIcon": "cube"
+}
