@@ -1,0 +1,14 @@
+{
+  "name": "Partijportaal.nl",
+  "order": 8,
+  "featured": false,
+  "accent": "indigo",
+  "inProgress": false,
+  "disciplines": "apps, web portal, website",
+  "status": "Live",
+  "url": "https://www.partijportaal.nl",
+  "summary": "The digital party office for your local political party. Collaborate on documents, manage the agendas for your council group and board, keep track of meeting minutes with action items, maintain an accurate membership database, and handle finances in a way that’s ready for audit committee approval—all in one place, hosted in the Netherlands.",
+  "image": "../../assets/projects/partijportaal-nl/image.webp",
+  "imageFocus": "top",
+  "tileIcon": "cube"
+}
