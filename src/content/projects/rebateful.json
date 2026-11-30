@@ -1,0 +1,14 @@
+{
+  "name": "Rebateful",
+  "order": 11,
+  "featured": false,
+  "accent": "indigo",
+  "inProgress": false,
+  "disciplines": "apps, web, backend",
+  "status": "Pilot Programme",
+  "url": "https://rebateful.net",
+  "summary": "Your travel receipts have money in them. Rebateful reads the sales tax on what you buy abroad, keeps it in a fund for that country, and lets you spend it at the airport duty free on your way home.",
+  "image": "../../assets/projects/rebateful/image.avif",
+  "imageFocus": "top",
+  "tileIcon": "cube"
+}
